@@ -43,7 +43,18 @@ A mobile application developed using Flutter to support tuition management.
 - GetX State Management
 - Google Mobile Ads
 
-🔗 🔗 [Download Ghore Tuition on Google Play](https://play.google.com/store/apps/details?id=com.Zylenc.ghoretuition)
+Key Highlights:
+Independently developed the Android application.
+Integrated Firebase Authentication and Cloud Firestore.
+Implemented state management using GetX.
+Integrated Google Mobile Ads.
+Successfully published on Google Play Store previously.
+
+Project Repository: Private (Source Code Not Publicly Available)
+
+Publishing Note: The application was previously published through a Google Play Console account that I subsequently transferred/sold. I no longer control that developer account or its current listing
+
+🔗[Download Ghore Tuition on Google Play](https://play.google.com/store/apps/details?id=com.Zylenc.ghoretuition)
 
 ---
 
